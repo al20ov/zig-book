@@ -24,3 +24,5 @@ foo.txt
 Chapters/15-vectors_files/
 
 **/*.quarto_ipynb
+
+zig-book-*

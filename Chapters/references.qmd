@@ -15,7 +15,7 @@ knitr::opts_chunk$set(
 
 
 
-::::: {.content-visible when-format="html"}
+::::: {.content-visible when-format="html,pdf"}
 
 # References {.unnumbered}
 

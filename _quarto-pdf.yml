@@ -1,0 +1,10 @@
+format:
+  pdf:
+    papersize: a4
+    number-sections: true
+    toc: true
+    include-in-header: latex-preamble.tex
+    latex-auto-install: false
+
+book:
+  output-file: zig-book
